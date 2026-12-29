@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "0dac131371de848e3a0dac6c7e4b45137e77fcc7",
+    "author": "wlandau <will.landau.oss@gmail.com>",
+    "time": "2026-11-29T19:13:45Z",
+    "files": 55,
+    "merge": false,
+    "message": "Fix https://github.com/ropensci/targets/issues/1605\n"
+  },
+  "repo": "https://github.com/ropensci/tarchetypes",
+  "pkg": "tarchetypes",
+  "time": "2026-12-29T14:02:49Z"
+}
